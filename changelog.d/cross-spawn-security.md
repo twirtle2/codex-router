@@ -1,0 +1,1 @@
+- **Updated the Control Center's Windows packaging dependency.** The transitive `cross-spawn` dependency now resolves to 7.1.2, which includes the fix for CVE-2026-137199. This does not change the core router runtime dependencies.
